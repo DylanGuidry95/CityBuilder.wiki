@@ -13,6 +13,7 @@
 * Hunter
 * Primitive Weapon smith
 * Fisherman
+* Forager
 
 # Industry
 
